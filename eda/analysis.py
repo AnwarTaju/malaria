@@ -11,3 +11,7 @@ def load_malaria_data(filepath):
 def cal_incidence(cases, pop):
     incidence = (cases / pop) * 10000
     return incidence
+
+x = np.array([1,2,3,4])
+y = x*x
+plt.plot(x,y)
